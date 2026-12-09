@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Language" content="pt-BR">
+    <meta name="google" content="notranslate">
+    <title>Minha Página</title>
+    <!-- BUILD_EASY_DATA:eyJlbGVtZW50cyI6W3siaWQiOiJlbF8xNzY2NjE2MDAwMTk4X3VueTg3OXJ2ZyIsInR5cGUiOiJzZWN0aW9uIiwic3R5bGVzIjp7ImFuaW1hdGlvbiI6Im5vbmUifSwiY29udGVudCI6IiIsImNoaWxkcmVuIjpbeyJpZCI6ImVsXzE3NjY2Mjk2MzY5ODFfdmJwZjF1OHp1IiwidHlwZSI6ImhlYWRpbmciLCJzdHlsZXMiOnsicGFkZGluZyI6IjE2cHgiLCJmb250U2l6ZSI6IjE0cHgiLCJhbmltYXRpb24iOiJub25lIiwidGV4dEFsaWduIjoiY2VudGVyIiwidGV4dENvbG9yIjoiI2Y1ZWMwMCIsImZvbnRXZWlnaHQiOiI3MDAifSwiY29udGVudCI6IvCflKVFbSBhbHRhIG5vIEJyYXNpbCJ9LHsiaWQiOiJlbF8xNzY2NjE2MDAwMTk4X3NpanRpa2w0cCIsInR5cGUiOiJoZWFkaW5nIiwic3R5bGVzIjp7InBhZGRpbmciOiIwIDAgMTZweCIsImZvbnRTaXplIjoiMjhweCIsImFuaW1hdGlvbiI6ImZhZGUtaW4iLCJ0ZXh0QWxpZ24iOiJjZW50ZXIiLCJ0ZXh0Q29sb3IiOiIjZmZmZmZmIiwiZm9udFdlaWdodCI6IjcwMCJ9LCJjb250ZW50IjoiTyByZXRvcm5vIGRvIGF0YWNhbnRlIHBlcmRpZG8gIn0seyJpZCI6ImVsXzE3NjY2MTYwMDAxOThfb3JwOGJlbXJlIiwidHlwZSI6InRleHQiLCJzdHlsZXMiOnsicGFkZGluZyI6IjAgMCAyNHB4IiwiZm9udFNpemUiOiIxNHB4IiwiYW5pbWF0aW9uIjoiZmFkZS1pbiIsInRleHRBbGlnbiI6ImNlbnRlciIsInRleHRDb2xvciI6IiNmZmFiMDEiLCJmb250V2VpZ2h0IjoiNDAwIn0sImNvbnRlbnQiOiJBcMOzcyBkZXogYW5vcyBkZXNhcGFyZWNpZG8gZG8gZnV0ZWJvbCwgdW0gYXRhY2FudGUgYnJpbGhhbnRlIHJldG9ybmEgw6Agc3VhIGNpZGFkZSBuYXRhbCBwYXJhIHRyZWluYXIgdW0gdGltZSBhbWFkb3IgZSByZWNvbnF1aXN0YXIgc2V1IC4uLiJ9LHsiaWQiOiJlbF8xNzc0MzYzNjI5OTEzXzh5ZTVnN3l6bCIsInNyYyI6Imh0dHBzOi8vaWlsaS5pby9Db0Qydm92Lm1kLmpwZyIsInR5cGUiOiJpbWFnZSIsInN0eWxlcyI6eyJ3aWR0aCI6IjUwJSIsImhlaWdodCI6ImF1dG8iLCJhbmltYXRpb24iOiJub25lIiwiYm9yZGVyUmFkaXVzIjoiOHB4In0sImNvbnRlbnQiOiIifSx7ImlkIjoiZWxfMTc2NjYxNjAwMDE5OF9qNnV5bzV0bjgiLCJ0eXBlIjoic3BhY2VyIiwic3R5bGVzIjp7ImhlaWdodCI6IjI0cHgiLCJhbmltYXRpb24iOiJub25lIn0sImNvbnRlbnQiOiIifSx7ImlkIjoiZWxfMTc4MTcxNDk3NDMzOV9tbDBhenR3MWkiLCJ0eXBlIjoidmlkZW8iLCJjb250ZW50IjoiIiwic3R5bGVzIjp7IndpZHRoIjoiNzAlIiwiaGVpZ2h0IjoiMzE1cHgiLCJib3JkZXJSYWRpdXMiOiI4cHgiLCJhbmltYXRpb24iOiJub25lIn0sInNyYyI6IiJ9XSwic2VjdGlvbkRhdGEiOnsicGFkZGluZ1RvcCI6IjQwcHgiLCJwYWRkaW5nTGVmdCI6IjIwcHgiLCJwYWRkaW5nUmlnaHQiOiIyMHB4IiwicGFkZGluZ0JvdHRvbSI6IjBweCIsImJhY2tncm91bmRDb2xvciI6IiMwZjBmMWEifX0seyJpZCI6ImVsXzE3NjY2MTYwMDAxOThfMTVoODdlaGpvIiwidHlwZSI6InNlY3Rpb24iLCJzdHlsZXMiOnsiYW5pbWF0aW9uIjoibm9uZSJ9LCJjb250ZW50IjoiIiwiY2hpbGRyZW4iOlt7ImlkIjoiZWxfMTc2NjYxNjAwMDE5OF9wYXgwcDhpYzIiLCJ0eXBlIjoib2ZmZXIiLCJzdHlsZXMiOnsicGFkZGluZyI6IjMycHgiLCJhbmltYXRpb24iOiJzY2FsZSIsInRleHRBbGlnbiI6ImNlbnRlciIsInRleHRDb2xvciI6IiNmZmZmZmYiLCJib3JkZXJDb2xvciI6IiMyYTJhM2UiLCJib3JkZXJXaWR0aCI6IjFweCIsImJvcmRlclJhZGl1cyI6IjE2cHgiLCJiYWNrZ3JvdW5kQ29sb3IiOiIjMDAwMDAwIn0sImNvbnRlbnQiOiIiLCJvZmZlckRhdGEiOnsicG9wdXAiOnsiYmFkZ2UiOiJVUEdSQURFIFBSRU1JVU0iLCJwcmljZSI6IlIkIDEwLDAwIiwidGl0bGUiOiJQYWNvdGUgUHJlbWl1bSIsImVuYWJsZWQiOnRydWUsImJlbmVmaXRzIjpbIjM1MDArIG1pbmlzc8OpcmllcyIsIkxhbsOnYW1lbnRvcyBkacOhcmlvcyBkZSBzw6lyaWVzIiwiVG9kb3MgZG9yYW1hcyBkb3MgYXBwcyBtYWlzIGZhbW9zb3MiLCJBY2Vzc28gdml0YWzDrWNpbyBhbyBjb250ZcO6ZG8iLCJOdW5jYSBtYWlzIHBhZ3VlIHBvciBuZW5odW1hIHPDqXJpZfCfmI0iXSwiYWNjZW50Q29sb3IiOiIjZDRhODUzIiwicGF5bWVudFR5cGUiOiJBY2Vzc28gVklUQUzDjUNJTyIsInByaW1hcnlCdXR0b25VcmwiOiJodHRwczovL3BheS5sb3dpZnkuY29tLmJyL2NoZWNrb3V0P3Byb2R1Y3RfaWQ9dGVzdGUiLCJwcmltYXJ5QnV0dG9uVGV4dCI6IlFVRVJPIE8gUFJFTUlVTSBQT1IgUiQxMCwwMCIsInNlY29uZGFyeUJ1dHRvblVybCI6Imh0dHBzOi8vcGF5Lmxvd2lmeS5jb20uYnIvY2hlY2tvdXQ/cHJvZHVjdF9pZD10ZXN0ZSIsInNlY29uZGFyeUJ1dHRvblRleHQiOiJRdWVybyBzw7MgYSBzw6lyaWUgcG9yIFIkNSAifSwicHJpY2UiOiJSJCA1LDAwIiwidGl0bGUiOiJPIHF1ZSB2b2PDqiB2YWkgcmVjZWJlcjoiLCJ2YXJpYW50IjoibWluaW1hbCIsImJlbmVmaXRzIjpbIlRlbXBvcmFkYSBDb21wbGV0YSAoVG9kb3Mgb3MgZXBpc8OzZGlvcykiLCJBY2Vzc28gVml0YWzDrWNpbyBlIGltZWRpYXRvICIsIlNlbSBtZW5zYWxpZGFkZSAoUGFnYW1lbnRvIMO6bmljbykiXSwiYnV0dG9uVXJsIjoiaHR0cHM6Ly9wYXkubG93aWZ5LmNvbS5ici9jaGVja291dD9wcm9kdWN0X2lkPXRnSlg4YiIsImJ1dHRvblRleHQiOiJRdWVybyBjb21wbGV0byBwb3IgNSwwMCIsInByaWNlQ29sb3IiOiIjZmRjNzAwIiwiYWNjZW50Q29sb3IiOiIjMjJjNTVlIiwiYnV0dG9uQ29sb3IiOiIjZmZhYjAxIiwicGF5bWVudFR5cGUiOiIoUGFnYW1lbnRvIMO6bmljbykiLCJtaW5pbWFsQ2hlY2tDb2xvciI6IiNmZGM3MDAifX0seyJpZCI6ImVsXzE3NjY2MTYwMDAxOThfcGtiajEyZW44IiwidHlwZSI6ImhlYWRpbmciLCJzdHlsZXMiOnsicGFkZGluZyI6IjMwcHgiLCJmb250U2l6ZSI6IjE4cHgiLCJhbmltYXRpb24iOiJmYWRlLWluIiwidGV4dEFsaWduIjoiY2VudGVyIiwidGV4dENvbG9yIjoiI2ZmZmZmZiIsImZvbnRXZWlnaHQiOiI3MDAifSwiY29udGVudCI6IlF1ZW0gYXNzaXN0aXUsIGFtb3Uh4p2k77iPIn0seyJpZCI6ImVsXzE3NjY2MTYwMDAxOThfejk3aDk5ZnhyIiwidHlwZSI6ImNhcm91c2VsIiwic3R5bGVzIjp7IndpZHRoIjoiMTAwJSIsImhlaWdodCI6IjUwMHB4IiwiYW5pbWF0aW9uIjoiZmFkZS1pbiIsImJvcmRlclJhZGl1cyI6IjE2cHgifSwiY29udGVudCI6IiIsImNhcm91c2VsRGF0YSI6eyJpbWFnZXMiOlsiaHR0cHM6Ly9pLmliYi5jby9ZVGJncFRIcy90ZXN0aW1vbmlhbC0yLndlYnAiLCJodHRwczovL2kuaWJiLmNvL3p2MTBncngvdGVzdGltb25pYWwtMS53ZWJwIl0sImF1dG9QbGF5Ijp0cnVlLCJpbnRlcnZhbCI6NDAwMH19XSwic2VjdGlvbkRhdGEiOnsicGFkZGluZ1RvcCI6IjQwcHgiLCJwYWRkaW5nTGVmdCI6IjIwcHgiLCJwYWRkaW5nUmlnaHQiOiIyMHB4IiwicGFkZGluZ0JvdHRvbSI6IjQwcHgiLCJiYWNrZ3JvdW5kQ29sb3IiOiIjMGYwZjFhIn19LHsiaWQiOiJlbF8xNzY2NjE2MDAwMTk4XzA4b2pkY3o1NyIsInR5cGUiOiJzZWN0aW9uIiwic3R5bGVzIjp7ImFuaW1hdGlvbiI6Im5vbmUifSwiY29udGVudCI6IiIsImNoaWxkcmVuIjpbeyJpZCI6ImVsXzE3NzM0NTIxNzk2NjBfcWVqaW53NzY3IiwidHlwZSI6IndoYXRzYXBwLWNhcmQiLCJzdHlsZXMiOnsicGFkZGluZyI6IjE2cHggMjRweCIsImFuaW1hdGlvbiI6ImZhZGUtaW4iLCJ0ZXh0QWxpZ24iOiJjZW50ZXIiLCJ0ZXh0Q29sb3IiOiIjMWExYTJlIiwiYm9yZGVyQ29sb3IiOiIjMjVEMzY2IiwiYm9yZGVyV2lkdGgiOiIycHgiLCJib3JkZXJSYWRpdXMiOiIxMnB4IiwiYmFja2dyb3VuZENvbG9yIjoiI2ZmZmZmZiJ9LCJjb250ZW50IjoiQXDDs3MgYSBjb21wcmEsIHZvY8OqIHJlY2ViZSBhY2Vzc28gZGlyZXRhbWVudGUgbm8gc2V1IFdoYXRzQXBwIn0seyJpZCI6ImVsXzE3NjY2MTYwMDAxOThfNGU1Yjl0ZXo4IiwidHlwZSI6Imd1YXJhbnRlZSIsInN0eWxlcyI6eyJiYWNrZ3JvdW5kQ29sb3IiOiIjMDAwMDAwIn0sImNvbnRlbnQiOiIiLCJndWFyYW50ZWVEYXRhIjp7ImRheXMiOjcsInRpdGxlIjoiR2FyYW50aWEgZGUgNyBEaWFzIiwiZmVhdHVyZXMiOlsiU2VtIGJ1cm9jcmFjaWEiLCJEZXZvbHXDp8OjbyBpbWVkaWF0YSIsIlNlbSBwZXJndW50YXMiXSwiYWNjZW50Q29sb3IiOiIjZjVlYzAwIiwiZGVzY3JpcHRpb24iOiJTZSB2b2PDqiBuw6NvIGZpY2FyIDEwMCUgc2F0aXNmZWl0byBjb20gbyBhY2Vzc28sIGRldm9sdmVtb3Mgc2V1IGRpbmhlaXJvIGludGVncmFsbWVudGUgZW0gYXTDqSA3IGRpYXMgYXDDs3MgYSBjb21wcmEuIn19XSwic2VjdGlvbkRhdGEiOnsicGFkZGluZ1RvcCI6IjQwcHgiLCJwYWRkaW5nTGVmdCI6IjIwcHgiLCJwYWRkaW5nUmlnaHQiOiIyMHB4IiwicGFkZGluZ0JvdHRvbSI6IjQwcHgiLCJiYWNrZ3JvdW5kQ29sb3IiOiIjMGYwZjFhIn19LHsiaWQiOiJlbF8xNzY2NjE2MDAwMTk4X2dsc2tpeTFwbiIsInR5cGUiOiJzZWN0aW9uIiwic3R5bGVzIjp7ImFuaW1hdGlvbiI6Im5vbmUifSwiY29udGVudCI6IiIsImNoaWxkcmVuIjpbXSwic2VjdGlvbkRhdGEiOnsicGFkZGluZ1RvcCI6IjQwcHgiLCJwYWRkaW5nTGVmdCI6IjIwcHgiLCJwYWRkaW5nUmlnaHQiOiIyMHB4IiwicGFkZGluZ0JvdHRvbSI6IjYwcHgiLCJiYWNrZ3JvdW5kQ29sb3IiOiIjMGYwZjFhIn19XSwicGFnZVN0eWxlcyI6eyJiYWNrZ3JvdW5kQ29sb3IiOiIjZmZmZmZmIiwibWF4V2lkdGgiOiI0ODBweCIsInBhZGRpbmciOiIyMHB4IiwidXNlR3JhZGllbnQiOmZhbHNlLCJncmFkaWVudENvbG9yMSI6IiMxYTFhMmUiLCJncmFkaWVudENvbG9yMiI6IiMwZjBmMWEiLCJncmFkaWVudERpcmVjdGlvbiI6InRvIGJvdHRvbSIsImZvbnRGYW1pbHkiOiJJbnRlciwgc2Fucy1zZXJpZiJ9LCJzY3JpcHRTZXR0aW5ncyI6eyJ1dG1pZnlTY3JpcHQiOnRydWUsImZhY2Vib29rUGl4ZWwiOmZhbHNlLCJmYWNlYm9va1BpeGVsSWQiOiIiLCJ1dG1pZnlQaXhlbCI6ZmFsc2UsInV0bWlmeVBpeGVsSWQiOiIiLCJiYWNrUmVkaXJlY3QiOmZhbHNlLCJiYWNrUmVkaXJlY3RVcmwiOiIiLCJ1cmdlbmN5QmFyIjpmYWxzZSwidXJnZW5jeUJhclN0eWxlIjoidGltZXIiLCJ1cmdlbmN5QmFyVGV4dCI6IvCflKVFbSBhbHRhIG5vIEJyYXNpbCIsInVyZ2VuY3lCYXJNaW51dGVzIjoyMCwidXJnZW5jeUJhckJnQ29sb3IiOiIjMDAwMDAwIiwidXJnZW5jeUJhclRleHRDb2xvciI6IiNjM2QxMTciLCJ1cmdlbmN5QmFySGlnaGxpZ2h0Q29sb3IiOiIjZmZmZjAwIiwiZmFrZVB1cmNoYXNlIjpmYWxzZSwiZmFrZVB1cmNoYXNlR2VuZGVyIjoiYm90aCIsImZha2VQdXJjaGFzZUludGVydmFsIjoxNSwiZmFrZVB1cmNoYXNlQmdDb2xvciI6IiMyMmM1NWUiLCJmYWtlUHVyY2hhc2VUZXh0Q29sb3IiOiIjZmZmZmZmIiwiZmFrZVB1cmNoYXNlUHJvZHVjdE5hbWUiOiIgTXVkYXIgcHJvIGludGVyaW9yLCBjYXNhciBjb20gdW0gYmlsaW9uw6FyaW8gIiwiZml4ZWRCdXR0b24iOmZhbHNlLCJmaXhlZEJ1dHRvblRleHQiOiJDT01QUkFSIEFHT1JBIiwiZml4ZWRCdXR0b25VcmwiOiIjIiwiZml4ZWRCdXR0b25CZ0NvbG9yIjoiI2RjMjYyNiIsImZpeGVkQnV0dG9uVGV4dENvbG9yIjoiI2ZmZmZmZiIsImZpeGVkQnV0dG9uQ29udGFpbmVyQmdDb2xvciI6InJnYmEoMCwwLDAsMC44KSIsImV4aXRQb3B1cCI6ZmFsc2UsImV4aXRQb3B1cFRpdGxlIjoiRXNwZXJlISIsImV4aXRQb3B1cFRleHQiOiJWb2PDqiBlc3TDoSBwcmVzdGVzIGEgcGVyZGVyIGVzc2Egb3BvcnR1bmlkYWRlIMO6bmljYSEiLCJleGl0UG9wdXBCdXR0b25UZXh0IjoiUVVFUk8gQVBST1ZFSVRBUiIsImV4aXRQb3B1cEJ1dHRvblVybCI6IiMiLCJleGl0UG9wdXBCZ0NvbG9yIjoiIzFhMWEyZSIsImV4aXRQb3B1cFRleHRDb2xvciI6IiNmZmZmZmYiLCJleGl0UG9wdXBCdXR0b25CZ0NvbG9yIjoiIzIyYzU1ZSIsImV4aXRQb3B1cEJ1dHRvblRleHRDb2xvciI6IiNmZmZmZmYiLCJleGl0UG9wdXBJbWFnZSI6IiIsImV4aXRQb3B1cENsb3NlQmdDb2xvciI6InJnYmEoMjU1LDI1NSwyNTUsMC4xKSIsImV4aXRQb3B1cENsb3NlSWNvbkNvbG9yIjoiI2ZmZmZmZiIsImV4aXRQb3B1cERlY2xpbmVUZXh0IjoiTsOjbywgb2JyaWdhZG8iLCJleGl0UG9wdXBEZWNsaW5lQmdDb2xvciI6InRyYW5zcGFyZW50IiwiZXhpdFBvcHVwRGVjbGluZVRleHRDb2xvciI6IiM5OTk5OTkiLCJjbG9ha2VyRW5hYmxlZCI6ZmFsc2UsImNsb2FrZXJCbG9ja0Rlc2t0b3AiOmZhbHNlLCJjbG9ha2VyQmxvY2tGb3JlaWduIjpmYWxzZSwiY2xvYWtlckJsb2NrQm90cyI6dHJ1ZSwiY2xvYWtlckJsb2NrUmVmZXJyZXJzIjpmYWxzZSwiY2xvYWtlckJsb2NrZWRSZWZlcnJlcnMiOiIiLCJjbG9ha2VyUmVkaXJlY3RVcmwiOiJodHRwczovL2dvb2dsZS5jb20iLCJjbG9ha2VyUmVkaXJlY3RJbkZyYW1lIjpmYWxzZSwiY2xvYWtlckFudGlJbnNwZWN0IjpmYWxzZSwiY2xvYWtlckFudGlTY3JlZW5zaG90IjpmYWxzZSwiY2xvYWtlclNlY3JldFRva2VuIjoiIiwiY2xvYWtlclRva2VuQnlwYXNzIjpmYWxzZSwiY2xvYWtlclJlcXVpcmVVdG1Tb3VyY2UiOmZhbHNlLCJjbG9ha2VyQWxsb3dlZFV0bVNvdXJjZXMiOiJmYiwgaWcsIGluc3RhZ3JhbSwgZmFjZWJvb2siLCJleGl0UG9wdXBFbmFibGVkIjpmYWxzZSwiZmFrZU5vdGlmaWNhdGlvbnNFbmFibGVkIjpmYWxzZX19:END_BUILD_EASY_DATA -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            overflow-x: hidden;
+            overflow-y: auto;
+            height: 100%;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #ffffff;
+            min-height: 100%;
+            padding: 0;
+            overflow-x: hidden;
+            overflow-y: auto;
+            width: 100%;
+            max-width: 100vw;
+            -webkit-overflow-scrolling: touch;
+            touch-action: pan-y;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 0;
+            }
+        }
+        
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 0px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            width: 100%;
+        }
+        
+        .content > :not(.section) {
+            margin-bottom: 16px;
+        }
+        
+        .content > :not(.section):last-child {
+            margin-bottom: 0;
+        }
+        
+        .content > .section {
+            margin-bottom: 0;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        @keyframes pulseBtn {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            }
+        }
+        
+        @keyframes shakeBtn {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-2px); }
+            20%, 40%, 60%, 80% { transform: translateX(2px); }
+            95% { transform: translateX(0); }
+        }
+        
+        @keyframes glowBtn {
+            0%, 100% {
+                box-shadow: 0 0 5px rgba(255, 255, 255, 0.2), 0 4px 14px rgba(0, 0, 0, 0.2);
+            }
+            50% {
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.5), 0 0 30px currentColor, 0 4px 14px rgba(0, 0, 0, 0.2);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 0px;
+            }
+            
+            .container {
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="content">
+        <div class="section" style="position: relative; background-color: #0f0f1a; padding-top: 40px; padding-bottom: 0px; padding-left: 20px; padding-right: 20px; margin-left: calc(-1 * 20px); margin-right: calc(-1 * 20px); width: calc(100% + 2 * 20px); margin-top: calc(-1 * 20px);"><div style="position: relative; z-index: 2;"><h2 style="color: #f5ec00; font-size: 14px; font-weight: 700; text-align: center; padding: 16px;">🔥Em alta no Brasil</h2>
+<h2 style="color: #ffffff; font-size: 28px; font-weight: 700; text-align: center; padding: 0 0 16px; animation: fadeIn 0.6s ease-out forwards; animation-delay: 0.1s; opacity: 0;">O retorno do atacante perdido </h2>
+<p style="color: #ffab01; font-size: 14px; font-weight: 400; text-align: center; padding: 0 0 24px; animation: fadeIn 0.6s ease-out forwards; animation-delay: 0.2s; opacity: 0;">Após dez anos desaparecido do futebol, um atacante brilhante retorna à sua cidade natal para treinar um time amador e reconquistar seu ...</p>
+<div style="display: flex; justify-content: center; margin-top: 0px; margin-bottom: 0px;"><img src="https://iili.io/CoD2vov.md.jpg" alt="Imagem" style="width: 50%; height: auto; border-radius: 8px; object-fit: cover;  " /></div>
+<div style="height: 24px;"></div>
+<div style="display: flex; justify-content: center; width: 100%;"><div style="width: 70%; max-width: 100%; aspect-ratio: 16/9; border-radius: 8px; overflow: hidden;"><iframe src="" style="width: 100%; height: 100%; border: none;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div></div></div>
+        <div class="section" style="position: relative; background-color: #0f0f1a; padding-top: 40px; padding-bottom: 40px; padding-left: 20px; padding-right: 20px; margin-left: calc(-1 * 20px); margin-right: calc(-1 * 20px); width: calc(100% + 2 * 20px);"><div style="position: relative; z-index: 2;"><div style="background-color: #000000; color: #ffffff; border-radius: 16px; padding: 32px; border: 2px solid #e5e7eb; position: relative; overflow: hidden;">
+          
+          <div style="display: inline-block; background-color: #fdc700; color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 16px;">O que você vai receber:</div>
+          
+          <div style="margin-bottom: 20px;">
+            
+          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid #e5e7eb;">
+            <div style="width: 6px; height: 6px; border-radius: 50%; background-color: #fdc700; flex-shrink: 0;"></div>
+            <span style="font-size: 14px;">Temporada Completa (Todos os episódios)</span>
+          </div>
+        
+          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid #e5e7eb;">
+            <div style="width: 6px; height: 6px; border-radius: 50%; background-color: #fdc700; flex-shrink: 0;"></div>
+            <span style="font-size: 14px;">Acesso Vitalício e imediato </span>
+          </div>
+        
+          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; padding-bottom: 8px; ">
+            <div style="width: 6px; height: 6px; border-radius: 50%; background-color: #fdc700; flex-shrink: 0;"></div>
+            <span style="font-size: 14px;">Sem mensalidade (Pagamento único)</span>
+          </div>
+        
+          </div>
+          <div style="text-align: center; margin-bottom: 16px;">
+            <p style="font-size: 12px; opacity: 0.6; margin-bottom: 4px; text-transform: uppercase;">(Pagamento único)</p>
+            
+            <span style="font-size: 36px; font-weight: 800; color: #fdc700;">R$ 5,00</span>
+          </div>
+          <button type="button" onclick="event.preventDefault();event.stopPropagation();event.stopImmediatePropagation();var id='offer_67usulva4-popup';var p=document.getElementById(id);if(p){p.style.display='flex';document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden';}return false;" style="display: block; width: 100%; padding: 12px 20px; background-color: #ffab01; color: #ffffff; font-size: 14px; font-weight: 600; text-align: center; border-radius: 8px; border: none; cursor: pointer;">Quero completo por 5,00</button>
+        </div>
+<h2 style="color: #ffffff; font-size: 18px; font-weight: 700; text-align: center; padding: 30px; animation: fadeIn 0.6s ease-out forwards; animation-delay: 0.2s; opacity: 0;">Quem assistiu, amou!❤️</h2>
+<div style="display: flex; justify-content: center;">
+        <div style="position: relative; overflow: hidden; width: 100%; max-width: 100%; border-radius: 16px; animation: fadeIn 0.6s ease-out forwards;">
+          <div id="carousel_blgac4948" style="display: flex; transition: transform 0.5s ease-out;">
+            
+        <img src="https://i.ibb.co/YTbgpTHs/testimonial-2.webp" alt="Slide 1" style="width: 100%; flex-shrink: 0; object-fit: cover; height: 500px; border-radius: 16px;" />
+      
+        <img src="https://i.ibb.co/zv10grx/testimonial-1.webp" alt="Slide 2" style="width: 100%; flex-shrink: 0; object-fit: cover; height: 500px; border-radius: 16px;" />
+      
+          </div>
+          <button onclick="(function(){var c=document.getElementById('carousel_blgac4948');var i=parseInt(c.dataset.index||0);var t=2;i=(i-1+t)%t;c.style.transform='translateX(-'+i*100+'%)';c.dataset.index=i;})();" style="position: absolute; left: 8px; top: 50%; transform: translateY(-50%); width: 32px; height: 32px; border-radius: 50%; background-color: rgba(0,0,0,0.5); color: white; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button onclick="(function(){var c=document.getElementById('carousel_blgac4948');var i=parseInt(c.dataset.index||0);var t=2;i=(i+1)%t;c.style.transform='translateX(-'+i*100+'%)';c.dataset.index=i;})();" style="position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 32px; height: 32px; border-radius: 50%; background-color: rgba(0,0,0,0.5); color: white; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+          <div style="position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px;">
+            <span style="width: 8px; height: 8px; border-radius: 50%; background-color: rgba(255,255,255,0.5);"></span><span style="width: 8px; height: 8px; border-radius: 50%; background-color: rgba(255,255,255,0.5);"></span>
+          </div>
+          <script>(function(){var c=document.getElementById('carousel_blgac4948');var i=0;var t=2;setInterval(function(){i=(i+1)%t;c.style.transform='translateX(-'+i*100+'%)';c.dataset.index=i;},4000);})();</script>
+        </div>
+      </div></div></div>
+        <div class="section" style="position: relative; background-color: #0f0f1a; padding-top: 40px; padding-bottom: 40px; padding-left: 20px; padding-right: 20px; margin-left: calc(-1 * 20px); margin-right: calc(-1 * 20px); width: calc(100% + 2 * 20px);"><div style="position: relative; z-index: 2;"><div style="display: flex; justify-content: center;">
+        <div style="display: flex; align-items: center; justify-content: center; gap: 12px; background-color: #ffffff; color: #1a1a2e; padding: 16px 24px; border-radius: 12px; border: 2px solid #25D366; animation: fadeIn 0.6s ease-out forwards;">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" style="width: 32px; height: 32px; flex-shrink: 0;" />
+          <span style="font-size: 14px; font-weight: 500;">Após a compra, você recebe acesso diretamente no seu WhatsApp</span>
+        </div>
+      </div>
+<div style="background-color: #000000; padding: 32px; border-radius: 16px; text-align: center; ">
+        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #f5ec0020, #f5ec0040); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f5ec00" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <polyline points="9 12 11 14 15 10" stroke="#f5ec00" stroke-width="2"></polyline>
+          </svg>
+        </div>
+        <h3 style="font-size: 24px; font-weight: 700; color: #ffffff; margin-bottom: 16px;">Garantia de 7 Dias</h3>
+        <p style="font-size: 14px; color: #ffffff; opacity: 0.8; margin-bottom: 20px; max-width: 400px; margin-left: auto; margin-right: auto; line-height: 1.6;">Se você não ficar 100% satisfeito com o acesso, devolvemos seu dinheiro integralmente em até 7 dias após a compra.</p>
+        <div style="display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;">
+          
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f5ec00" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span style="font-size: 14px; color: #ffffff;">Sem burocracia</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f5ec00" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span style="font-size: 14px; color: #ffffff;">Devolução imediata</span>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f5ec00" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span style="font-size: 14px; color: #ffffff;">Sem perguntas</span>
+        </div>
+      
+        </div>
+      </div></div></div>
+        <div class="section" style="position: relative; background-color: #0f0f1a; padding-top: 40px; padding-bottom: 60px; padding-left: 20px; padding-right: 20px; margin-left: calc(-1 * 20px); margin-right: calc(-1 * 20px); width: calc(100% + 2 * 20px);"><div style="position: relative; z-index: 2;"></div></div>
+        </div>
+    </div>
+    
+    
+    
+  <script>
+    (function() {
+      try {
+        var STORAGE_KEY = '_lowify_utm_params';
+        var trackingKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 
+                           'utm_id', 'fbclid', 'gclid', 'ref', 'src', 'sck', 'xcod', 'ttclid', 'li_fat_id'];
+        
+        // Function to get stored UTMs from localStorage
+        function getStoredUtms() {
+          try {
+            var stored = localStorage.getItem(STORAGE_KEY);
+            return stored ? JSON.parse(stored) : {};
+          } catch(e) { return {}; }
+        }
+        
+        // Function to save UTMs to localStorage
+        function saveUtms(params) {
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(params));
+          } catch(e) {}
+        }
+        
+        // Capture UTMs from the real page URL.
+        // IMPORTANT: published pages are rendered inside an iframe via srcDoc,
+        // so window.location.search inside the iframe is usually empty.
+        // We must fallback to the top/parent URL (same-origin) or referrer.
+        function getEffectiveSearch() {
+          try {
+            var s = (window.location && window.location.search) ? window.location.search : '';
+            if (s) return s;
+          } catch(e) {}
+
+          // Try top (best) then parent
+          try {
+            if (window.top && window.top !== window && window.top.location) {
+              var ts = window.top.location.search || '';
+              if (ts) return ts;
+            }
+          } catch(e) {}
+
+          try {
+            if (window.parent && window.parent !== window && window.parent.location) {
+              var ps = window.parent.location.search || '';
+              if (ps) return ps;
+            }
+          } catch(e) {}
+
+          // Last resort: parse referrer
+          try {
+            if (document.referrer) {
+              var refUrl = new URL(document.referrer);
+              return refUrl.search || '';
+            }
+          } catch(e) {}
+
+          return '';
+        }
+
+        var currentParams = getEffectiveSearch();
+        var urlParams = new URLSearchParams(currentParams || '');
+        var newUtmParams = {};
+        
+        urlParams.forEach(function(value, key) {
+          // Only capture if value is not empty
+          if (value && value.trim() !== '') {
+            var lowerKey = key.toLowerCase();
+            if (key.startsWith('utm_') || trackingKeys.includes(lowerKey)) {
+              newUtmParams[key] = value;
+            }
+          }
+        });
+        
+        // Merge with stored UTMs (new params override old ones)
+        var storedUtms = getStoredUtms();
+        var utmParams = {};
+        
+        // First add stored params (only non-empty)
+        for (var k in storedUtms) {
+          if (storedUtms[k] && storedUtms[k].trim() !== '') {
+            utmParams[k] = storedUtms[k];
+          }
+        }
+        
+        // Then override with new params from URL (only non-empty)
+        for (var k in newUtmParams) {
+          if (newUtmParams[k] && newUtmParams[k].trim() !== '') {
+            utmParams[k] = newUtmParams[k];
+          }
+        }
+        
+        // Save merged params back to localStorage
+        if (Object.keys(utmParams).length > 0) {
+          saveUtms(utmParams);
+        }
+        
+        // If no tracking params found, exit
+        if (Object.keys(utmParams).length === 0) return;
+        
+        // Function to append params to a URL (FORCE override existing params)
+        function appendParamsToUrl(url) {
+          if (!url || url === '#' || url.startsWith('javascript:')) return url;
+          
+          try {
+            var urlObj = new URL(url, window.location.origin);
+            
+            // FORCE override - always set our UTMs, replacing any existing values
+            // This ensures our tracked UTMs override "organic" or empty values
+            for (var key in utmParams) {
+              var val = utmParams[key];
+              if (val && val.trim() !== '') {
+                // Always override - remove existing and set new
+                urlObj.searchParams.delete(key);
+                urlObj.searchParams.set(key, val);
+              }
+            }
+            
+            // Also remove any empty UTM params that might be in the URL
+            var keysToCheck = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+            keysToCheck.forEach(function(k) {
+              var existing = urlObj.searchParams.get(k);
+              // Remove if empty, "organic" (default), or not in our tracked params
+              if (existing !== null && (existing === '' || existing === 'organic') && !utmParams[k]) {
+                urlObj.searchParams.delete(k);
+              }
+            });
+            
+            return urlObj.toString();
+          } catch(e) {
+            // If URL parsing fails, we need to handle manually
+            // First, try to remove existing UTM params from the URL
+            var cleanUrl = url;
+            var trackingToReplace = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id'];
+            trackingToReplace.forEach(function(param) {
+              // Remove param=value& or &param=value or ?param=value
+              cleanUrl = cleanUrl.replace(new RegExp('[?&]' + param + '=[^&]*', 'gi'), '');
+            });
+            // Clean up any double && or trailing ?
+            cleanUrl = cleanUrl.replace(/&&/g, '&').replace(/?&/g, '?').replace(/?$/g, '').replace(/&$/g, '');
+            
+            // Now append our params
+            var paramsToAdd = [];
+            for (var k in utmParams) {
+              var v = utmParams[k];
+              if (v && v.trim() !== '') {
+                paramsToAdd.push(encodeURIComponent(k) + '=' + encodeURIComponent(v));
+              }
+            }
+            if (paramsToAdd.length === 0) return cleanUrl || url;
+            var separator = cleanUrl.includes('?') ? '&' : '?';
+            return cleanUrl + separator + paramsToAdd.join('&');
+          }
+        }
+        
+        // Process all links on page load
+        function processLinks() {
+          var links = document.querySelectorAll('a[href]');
+          links.forEach(function(link) {
+            var href = link.getAttribute('href');
+            if (href && href !== '#' && !href.startsWith('javascript:') && !href.startsWith('#')) {
+              link.setAttribute('href', appendParamsToUrl(href));
+            }
+          });
+        }
+        
+        // Run on DOMContentLoaded
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', processLinks);
+        } else {
+          processLinks();
+        }
+        
+        // Also observe for dynamically added links (popups, etc)
+        var observer = new MutationObserver(function(mutations) {
+          mutations.forEach(function(mutation) {
+            mutation.addedNodes.forEach(function(node) {
+              if (node.nodeType === 1) {
+                if (node.tagName === 'A' && node.hasAttribute('href')) {
+                  var href = node.getAttribute('href');
+                  if (href && href !== '#' && !href.startsWith('javascript:') && !href.startsWith('#')) {
+                    node.setAttribute('href', appendParamsToUrl(href));
+                  }
+                }
+                // Check child links
+                var childLinks = node.querySelectorAll ? node.querySelectorAll('a[href]') : [];
+                childLinks.forEach(function(link) {
+                  var href = link.getAttribute('href');
+                  if (href && href !== '#' && !href.startsWith('javascript:') && !href.startsWith('#')) {
+                    link.setAttribute('href', appendParamsToUrl(href));
+                  }
+                });
+              }
+            });
+          });
+        });
+        
+        observer.observe(document.body || document.documentElement, { 
+          childList: true, 
+          subtree: true 
+        });
+        
+        // ===== NAVIGATION INTERCEPTORS (window.open / location / inline onclick / forms) =====
+        // Goal: pass UTMs even when navigation is triggered by JS (buttons, custom HTML, etc.)
+
+        // Intercept window.open (works in most browsers)
+        try {
+          var originalWindowOpen = window.open;
+          if (originalWindowOpen) {
+            window.open = function(url, target, features) {
+              if (url && typeof url === 'string') {
+                url = appendParamsToUrl(url);
+              }
+              return originalWindowOpen.call(window, url, target, features);
+            };
+          }
+        } catch(e) {}
+
+        // Intercept Location.assign/replace at the prototype level (more compatible than overwriting instance methods)
+        try {
+          var locProto = Object.getPrototypeOf(window.location);
+          if (locProto) {
+            if (typeof locProto.assign === 'function') {
+              var originalAssign = locProto.assign;
+              locProto.assign = function(url) {
+                if (url && typeof url === 'string') {
+                  url = appendParamsToUrl(url);
+                }
+                return originalAssign.call(this, url);
+              };
+            }
+            if (typeof locProto.replace === 'function') {
+              var originalReplace = locProto.replace;
+              locProto.replace = function(url) {
+                if (url && typeof url === 'string') {
+                  url = appendParamsToUrl(url);
+                }
+                return originalReplace.call(this, url);
+              };
+            }
+          }
+        } catch(e) {}
+
+        // Best-effort intercept for location.href setter (some browsers forbid redefining)
+        try {
+          var proto = Object.getPrototypeOf(window.location);
+          var hrefDescriptor = proto ? Object.getOwnPropertyDescriptor(proto, 'href') : null;
+          if (!hrefDescriptor) {
+            hrefDescriptor = Object.getOwnPropertyDescriptor(Location.prototype, 'href');
+          }
+          if (hrefDescriptor && hrefDescriptor.set) {
+            var originalHrefSetter = hrefDescriptor.set;
+            Object.defineProperty(hrefDescriptor === (proto && Object.getOwnPropertyDescriptor(proto, 'href')) ? proto : Location.prototype, 'href', {
+              get: hrefDescriptor.get,
+              set: function(url) {
+                if (url && typeof url === 'string') {
+                  url = appendParamsToUrl(url);
+                }
+                return originalHrefSetter.call(this, url);
+              },
+              configurable: true
+            });
+          }
+        } catch(e) {}
+
+        function patchInlineOnclick(el) {
+          try {
+            if (!el || !el.getAttribute) return;
+            var onclick = el.getAttribute('onclick');
+            if (!onclick) return;
+
+            // Replace any hardcoded URLs inside onclick="..." with UTM-appended versions.
+            // Works for both single and double quotes inside the attribute.
+            // NOTE: do not include the backtick char in this regex because this script is embedded in a JS template literal.
+            var replaced = onclick.replace(/(https?://[^s'"<>]+)(?![^s]*))/g, function(u) {
+              return appendParamsToUrl(u);
+            });
+
+            if (replaced !== onclick) {
+              el.setAttribute('onclick', replaced);
+            }
+          } catch(e) {}
+        }
+
+        function patchFormAction(form) {
+          try {
+            if (!form) return;
+            var action = form.getAttribute('action');
+            if (action) form.setAttribute('action', appendParamsToUrl(action));
+
+            // Also handle <button formaction="...">
+            var btns = form.querySelectorAll ? form.querySelectorAll('[formaction]') : [];
+            btns.forEach(function(b) {
+              var fa = b.getAttribute('formaction');
+              if (fa) b.setAttribute('formaction', appendParamsToUrl(fa));
+            });
+          } catch(e) {}
+        }
+
+        // Capture-phase click patching (runs before inline onclick and most listeners)
+        document.addEventListener('click', function(e) {
+          try {
+            var node = e.target;
+            while (node && node !== document.body) {
+              // Anchor: patch right before navigation
+              if (node.tagName === 'A' && node.getAttribute) {
+                var href = node.getAttribute('href');
+                if (href && href !== '#' && !href.startsWith('javascript:') && !href.startsWith('#')) {
+                  node.setAttribute('href', appendParamsToUrl(href));
+                }
+                patchInlineOnclick(node);
+                break;
+              }
+
+              // Buttons / custom clickable elements
+              if (node.getAttribute) {
+                // data-href style navigation
+                var dataHref = node.getAttribute('data-href') || node.getAttribute('data-url') || node.getAttribute('data-link');
+                if (dataHref) {
+                  var patched = appendParamsToUrl(dataHref);
+                  node.setAttribute('data-href', patched);
+                  node.setAttribute('data-url', patched);
+                  node.setAttribute('data-link', patched);
+                }
+
+                // inline onclick with hardcoded URL
+                patchInlineOnclick(node);
+
+                // if inside a form, patch form action too
+                var form = node.closest ? node.closest('form') : null;
+                if (form) patchFormAction(form);
+              }
+
+              node = node.parentElement;
+            }
+          } catch(err) {}
+        }, true);
+
+        // Patch on submit too (covers Enter-to-submit, programmatic submits, etc)
+        document.addEventListener('submit', function(e) {
+          try { patchFormAction(e.target); } catch(err) {}
+        }, true);
+        
+      } catch(e) { console.warn('UTM passthrough error:', e); }
+    })();
+  </script>
+    
+        <div id="offer_67usulva4-popup" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(0, 0, 0, 0.85); z-index: 2147483647; align-items: center; justify-content: center; padding: 12px; overflow-y: auto; overscroll-behavior: contain;" onclick="if(event.target===this){ document.getElementById('offer_67usulva4-popup').style.display='none'; document.documentElement.style.overflow=''; document.body.style.overflow=''; }">
+          <div style="background: #1a1a2e; border-radius: 16px; padding: 20px; max-width: 360px; width: 100%; position: relative; border: 2px solid #d4a853; box-shadow: 0 0 40px #d4a85340; margin: auto;">
+            <button onclick="document.getElementById('offer_67usulva4-popup').style.display='none'; document.documentElement.style.overflow=''; document.body.style.overflow='';" style="position: absolute; top: 12px; right: 12px; background: none; border: none; color: #888; cursor: pointer; font-size: 20px; line-height: 1;">&times;</button>
+            <div style="text-align: center;">
+              <span style="display: inline-block; background-color: #d4a853; color: #1a1a2e; padding: 6px 14px; border-radius: 16px; font-size: 11px; font-weight: 700; text-transform: uppercase; margin-bottom: 12px;">UPGRADE PREMIUM</span>
+              <h3 style="font-size: 22px; font-weight: 700; color: #ffffff; margin-bottom: 8px;">Pacote Premium</h3>
+              <div style="margin-bottom: 4px;">
+                <span style="font-size: 36px; font-weight: 800; color: #d4a853; line-height: 1;">R$ 10,00</span>
+              </div>
+              <p style="font-size: 13px; color: #ffffff; margin-bottom: 16px;">Acesso VITALÍCIO</p>
+              <div style="background-color: rgba(255,255,255,0.05); border-radius: 10px; padding: 14px; margin-bottom: 16px; text-align: left;">
+                <p style="font-size: 10px; font-weight: 600; text-transform: uppercase; color: #d4a853; margin-bottom: 10px;">INCLUI:</p>
+                
+          <div style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;">
+            <div style="width: 16px; height: 16px; border-radius: 50%; background-color: #d4a853; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <span style="font-size: 13px; line-height: 1.4; color: #ffffff;">3500+ minisséries</span>
+          </div>
+        
+          <div style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;">
+            <div style="width: 16px; height: 16px; border-radius: 50%; background-color: #d4a853; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <span style="font-size: 13px; line-height: 1.4; color: #ffffff;">Lançamentos diários de séries</span>
+          </div>
+        
+          <div style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;">
+            <div style="width: 16px; height: 16px; border-radius: 50%; background-color: #d4a853; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <span style="font-size: 13px; line-height: 1.4; color: #ffffff;">Todos doramas dos apps mais famosos</span>
+          </div>
+        
+          <div style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;">
+            <div style="width: 16px; height: 16px; border-radius: 50%; background-color: #d4a853; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <span style="font-size: 13px; line-height: 1.4; color: #ffffff;">Acesso vitalício ao conteúdo</span>
+          </div>
+        
+          <div style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;">
+            <div style="width: 16px; height: 16px; border-radius: 50%; background-color: #d4a853; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <span style="font-size: 13px; line-height: 1.4; color: #ffffff;">Nunca mais pague por nenhuma série😍</span>
+          </div>
+        
+              </div>
+               <button type="button" data-href="https://pay.lowify.com.br/checkout?product_id=teste" onclick="event.stopImmediatePropagation();window.open('https://pay.lowify.com.br/checkout?product_id=teste','_blank');" style="display: block; width: 100%; padding: 12px 16px; background-color: #d4a853; color: #1a1a2e; font-size: 14px; font-weight: 700; text-align: center; border-radius: 10px; text-decoration: none; text-transform: uppercase; margin-bottom: 8px; border: none; cursor: pointer;">QUERO O PREMIUM POR R$10,00</button>
+               <button type="button" data-href="https://pay.lowify.com.br/checkout?product_id=teste" onclick="event.stopImmediatePropagation();window.open('https://pay.lowify.com.br/checkout?product_id=teste','_blank');" style="display: block; width: 100%; padding: 10px 16px; background-color: transparent; color: #888; font-size: 12px; font-weight: 500; text-align: center; border-radius: 10px; text-decoration: none; border: 1px solid #444; cursor: pointer;">Quero só a série por R$5 </button>
+            </div>
+          </div>
+        </div>
+</body>
+</html>
